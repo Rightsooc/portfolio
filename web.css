@@ -1,0 +1,243 @@
+body {
+
+    background-image: url("OIP1.webp");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 0;
+    background-attachment: fixed;
+
+}
+
+header{
+    
+ position: sticky;
+ 
+
+}
+
+nav {
+
+    display: flex;
+    margin: 0;
+    justify-content: center;
+    background-color: gray;
+    
+    
+
+}
+
+nav ul {
+
+    padding: 0;
+    margin: auto;
+    display: flex;
+   
+
+    
+   
+}
+
+nav ul li {
+
+    list-style: none;
+   
+    
+}
+
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+   
+}
+
+
+button {
+    border: 1px solid skyblue;
+    border: none;
+    border-radius: 15px;
+    margin: 0 5px;
+    background-color: grey;
+    color: white;
+    font-weight: bold;
+}
+
+button:hover {
+    
+    border-style: solid;
+    
+}
+
+
+.align {
+    line-height: 1.2; 
+    font-family: Georgia, serif;
+    text-align: justify;
+    text-transform: capitalize;
+    color: white;
+    margin-right: 10%;
+    max-width: 900px;
+    font-size: 18px;
+    position: absolute;
+    top: 50px;
+    left: 190px;
+    word-spacing: 0;
+    letter-spacing: 1px;
+    
+}
+
+#img01{
+
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: flex;
+    object-fit: cover;
+    vertical-align: bottom;
+    border: 3px solid gray;
+    position: absolute;
+    top: 60px;
+    left: 20px;
+}
+
+.wrapper{
+
+    display: flex;
+    position: relative;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+
+.design{
+
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+}
+
+
+h4{
+    margin-left: 1%;
+    color: white;
+}
+
+
+.fa-solid {
+
+    margin-right: 5px;
+}
+
+
+.brands a {
+
+    display: flex;
+    text-decoration: none;
+    color: white;
+    gap: 10px;
+}
+
+#sapp{
+
+    color: white;
+    border-radius: 9px;
+     font-size: 30px;
+     margin-top: 1%;
+     
+}
+
+#sapp:hover{
+    color: green;
+}
+
+#twits{
+
+    color: white;
+    font-size: 30px;
+}
+
+#twits:hover{
+    color: black;
+}
+
+#linke{
+    font-size: 30px;
+    color: white;
+}
+
+#linke:hover{
+
+    background-color: blue;
+}
+
+#insta{
+    font-size: 30px;
+    color: white;
+    
+    }   
+
+#insta:hover{
+
+    color: #E1306C;
+}
+
+@media screen and (max-width: 900px) {
+
+.wrapper.align #img01 {
+
+    display: flex;
+    text-align: justify;
+}
+
+
+}
+
+@media screen and (max-width: 400px) {
+
+
+    .wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    #img01 {
+        position: static;
+        width: 120px;
+        height: 120px;
+        margin-top: 20px;
+    }
+
+    .align {
+        position: static;
+        margin: 20px;
+        max-width: 90%;
+        font-size: 16px;
+        text-align: center;
+        line-height: 1.6;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+
+    button {
+        width: 90%;
+    }
+}
+
+    
+
+
+
